@@ -42,7 +42,7 @@
 * index on `ticker, unique: true`
 
 ## `trading_log`
-| column name   | data type | details               | description                                                                                                                 |
+| Column Name   | Data Type | Details               | Description                                                                                                                 |
 |---------------|-----------|-----------------------|-----------------------------------------------------------------------------------------------------------------------------|
 | id            | integer   | not null, primary key | Trade log id                                                                                                                |
 | order_type    | string    | not null              | Type of order: market order (default), limit order, stop loss order, stop limit order, trailing stop order, recurring order |
