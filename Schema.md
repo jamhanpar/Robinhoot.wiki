@@ -22,7 +22,7 @@
 | column name          | data type | details                   | description                                      |
 |----------------------|-----------|---------------------------|--------------------------------------------------|
 | id                   | integer   | not null, primary key     | Stock internal ID                                |
-| name                 | string    | not null                  | Stock name                                       |
+| name                 | string    | not null, indexed, unique | Stock name                                       |
 | ticker               | string    | not null, indexed, unique | Stock ticker symbol                              |
 | price                | float     | not null                  | Stock price                                      |
 | ceo                  | string    | not null                  | Name of CEO                                      |
@@ -38,6 +38,7 @@
 | created_at           | datetime  | not null                  | Automatic timestamp                              |
 | updated_at           | datetime  | not null                  | Automatic timestamp                              |
 
+* index on `name, unique: true`
 * index on `ticker, unique: true`
 
 ## `trading log`
@@ -58,5 +59,8 @@
 | user_id       | integer   | not null, foreign key     | ID of logged in user                                                                                                        |
 | created_at    | datetime  | not null                  | Automatic timestamp                                                                                                         |
 | updated_at    | datetime  | not null                  | Automatic timestamp                                                                                                         |
+
+* `user_id` references `users`
+* `ticker` references `stocks`
 
 ## `price over time`
