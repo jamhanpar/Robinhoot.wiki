@@ -64,3 +64,18 @@
 * `ticker` references `stocks`
 
 ## `historical_data`
+| column name | data type | details               | description                                  |
+|-------------|-----------|-----------------------|----------------------------------------------|
+| id          | integer   | not null, primary key |                                              |
+| ticker      | string    | not null              | Stock ticker                                 |
+| date        | datetime  | not null              | Date of stock price                          |
+| time        | datetime  | not null              | Time in hours                                |
+| open        | float     | not null              | Opening price in the given timeframe         |
+| high        | float     | not null              | Highest price in the given timeframe         |
+| low         | float     | not null              | Lowest price in the given timeframe          |
+| close       | float     | not null              | Closing price in the given timeframe         |
+| volume      | integer   | not null              | Average volume traded in the given timeframe |
+| created_at  | datetime  | not null              | Automatic timestamp                          |
+| updated_at  | datetime  | not null              | Automatic timestamp                          |
+
+* `ticker` references `stocks`
