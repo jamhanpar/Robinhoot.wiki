@@ -2,9 +2,9 @@
 
 **2. Sign In, Sign Up, and Log Out - 01/19/21 - 1 day**
 - Users can: 
-* > sign up
-* > sign in
-* > log out
+> * sign up
+> * sign in
+> * log out
 - Users can only access their dashboard, portfolio and trading account information after logging in
 - 
 
