@@ -63,4 +63,4 @@
 * `user_id` references `users`
 * `ticker` references `stocks`
 
-## `historical_price_data`
+## `historical_data`
