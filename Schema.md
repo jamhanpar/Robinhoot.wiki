@@ -41,7 +41,7 @@
 * index on `name, unique: true`
 * index on `ticker, unique: true`
 
-## `trading log`
+## `trading_log`
 | column name   | data type | details                   | description                                                                                                                 |
 |---------------|-----------|---------------------------|-----------------------------------------------------------------------------------------------------------------------------|
 | id            | integer   | not null, primary key     | Trade log id                                                                                                                |
@@ -63,4 +63,4 @@
 * `user_id` references `users`
 * `ticker` references `stocks`
 
-## `historical price data`
+## `historical_price_data`
