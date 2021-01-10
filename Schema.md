@@ -38,5 +38,6 @@
 | created_at           | datetime  | not null                  | Automatic timestamp                              |
 | updated_at           | datetime  | not null                  | Automatic timestamp                              |
 
+* index on `ticker, unique: true`
 
 ## `trading log`
