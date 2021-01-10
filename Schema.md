@@ -58,3 +58,5 @@
 | user_id       | integer   | not null                  | ID of logged in user                                                                                                        |
 | created_at    | datetime  | not null                  | Automatic timestamp                                                                                                         |
 | updated_at    | datetime  | not null                  | Automatic timestamp                                                                                                         |
+
+## `price over time`
