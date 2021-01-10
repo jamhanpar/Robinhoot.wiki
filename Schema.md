@@ -42,24 +42,23 @@
 * index on `ticker, unique: true`
 
 ## `trading_log`
-| Column Name   | Data Type | Details                   | Description                                                                                    
-                             |
-|---------------|-----------|---------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| id            | integer   | not null, primary key     | Trade log id                                                                                                                |
-| order_type    | string    | not null                  | Type of order: market order (default), limit order, stop loss order, stop limit order, trailing stop order, recurring order |
-| buy_or_sell   | string    | not null                  | Indicator of buying stock or selling stock, options are: 'buy' or 'sell'                                                    |
-| invested_in   | string    | not null                  | Invested in: 1) shares 2) dollars                                                                                           |
-| shares        | integer   | not null                  | # of shares purchased by user input                                                                                         |
-| mkt_price     | float     | not null                  | Current stock price                                                                                                         |
-| est_cost      | float     | not null                  | Cost of # of shares purchased                                                                                               |
-| amount        | float     | not null                  | $ amount of how much to invest                                                                                              |
-| est_quantity  | float     | not null                  | # of shares calculated based on desired $ amount of investment                                                              |
-| est_credit    | float     | not null                  | $ amount after x # of shares were sold                                                                                      |
-| actual_shares | float     | not null                  | # of shares actually purchased or sold                                                                                      |
-| ticker        | string    | not null, foreign key     | stock symbol purchased                                                                                                      |
-| user_id       | integer   | not null, foreign key     | ID of logged in user                                                                                                        |
-| created_at    | datetime  | not null                  | Automatic timestamp                                                                                                         |
-| updated_at    | datetime  | not null                  | Automatic timestamp                                                                                                         |
+| column name   | data type | details               | description                                                                                                                 |
+|---------------|-----------|-----------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| id            | integer   | not null, primary key | Trade log id                                                                                                                |
+| order_type    | string    | not null              | Type of order: market order (default), limit order, stop loss order, stop limit order, trailing stop order, recurring order |
+| buy_or_sell   | string    | not null              | Indicator of buying stock or selling stock, options are: 'buy' or 'sell'                                                    |
+| invested_in   | string    | not null              | Invested in: 1) shares 2) dollars                                                                                           |
+| shares        | integer   | not null              | # of shares purchased by user input                                                                                         |
+| mkt_price     | float     | not null              | Current stock price                                                                                                         |
+| est_cost      | float     | not null              | Cost of # of shares purchased                                                                                               |
+| amount        | float     | not null              | $ amount of how much to invest                                                                                              |
+| est_quantity  | float     | not null              | # of shares calculated based on desired $ amount of investment                                                              |
+| est_credit    | float     | not null              | $ amount after x # of shares were sold                                                                                      |
+| actual_shares | float     | not null              | # of shares actually purchased or sold                                                                                      |
+| ticker        | string    | not null, foreign key | stock symbol purchased                                                                                                      |
+| user_id       | integer   | not null, foreign key | ID of logged in user                                                                                                        |
+| created_at    | datetime  | not null              | Automatic timestamp                                                                                                         |
+| updated_at    | datetime  | not null              | Automatic timestamp                                                                                                         |
 
 * `user_id` references `users`
 * `ticker` references `stocks`
