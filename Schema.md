@@ -54,7 +54,7 @@
 | est_quantity  | float     | not null                  | # of shares calculated based on desired $ amount of investment                                                              |
 | est_credit    | float     | not null                  | $ amount after x # of shares were sold                                                                                      |
 | actual_shares | float     | not null                  | # of shares actually purchased or sold                                                                                      |
-| ticker        | string    | not null, indexed, unique | stock symbol purchased                                                                                                      |
+| ticker        | string    | not null                  | stock symbol purchased                                                                                                      |
 | user_id       | integer   | not null                  | ID of logged in user                                                                                                        |
 | created_at    | datetime  | not null                  | Automatic timestamp                                                                                                         |
 | updated_at    | datetime  | not null                  | Automatic timestamp                                                                                                         |
