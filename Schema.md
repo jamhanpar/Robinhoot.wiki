@@ -43,7 +43,7 @@
 
 ## `trading_log`
 | Column Name   | Data Type | Details                   | Description                                                                                    
-|
+                             |
 |---------------|-----------|---------------------------|-----------------------------------------------------------------------------------------------------------------------------|
 | id            | integer   | not null, primary key     | Trade log id                                                                                                                |
 | order_type    | string    | not null                  | Type of order: market order (default), limit order, stop loss order, stop limit order, trailing stop order, recurring order |
