@@ -30,8 +30,8 @@
 | headquarters         | string    | not null                  | Location of corporate headquarter                |
 | founded_yr           | integer   | not null                  | Year the company was founded                     |
 | mkt_cap              | integer   | not null                  | Market cap of the company                        |
-| price-earnings-ratio | float     | not null                  | Price-earnings ratio                             |
-| dividend_yld         | float     | not null                  | Quarterly Dividend Yield                         |
+| pe-ratio             | float     | not null                  | Price-earnings ratio                             |
+| div_yld              | float     | not null                  | Quarterly Dividend Yield                         |
 | avg_vol              | integer   | not null                  | Average volume traded for the week               |
 | description          | string    | not null                  | Description of the company and what they do      |
 | sectors              | string    | not null                  | A string of relevant sectors separated by commas |
