@@ -12,3 +12,7 @@
 | balance         | float     | not null                  | User's current balance      |
 | created_at      | datetime  | not null                  | Automatic timestamp         |
 | updated_at      | datetime  | not null                  | Automatic timestamp         |
+
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
