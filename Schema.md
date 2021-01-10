@@ -1,6 +1,6 @@
 ## `users`
 
-| column name     | data type | details                   | description                 |
+| Column Name     | Data Type | Details                   | Description                 |
 |-----------------|-----------|---------------------------|-----------------------------|
 | id              | integer   | not null, primary key     | User's unique id            |
 | first_name      | string    | not null                  | User's first name           |
@@ -19,7 +19,7 @@
 
 
 ## `stocks`
-| column name          | data type | details                   | description                                      |
+| Column Name          | Data Type | Details                   | Description                                      |
 |----------------------|-----------|---------------------------|--------------------------------------------------|
 | id                   | integer   | not null, primary key     | Stock internal ID                                |
 | name                 | string    | not null, indexed, unique | Stock name                                       |
@@ -42,7 +42,8 @@
 * index on `ticker, unique: true`
 
 ## `trading_log`
-| column name   | data type | details                   | description                                                                                                                 |
+| Column Name   | Data Type | Details                   | Description                                                                                    
+|
 |---------------|-----------|---------------------------|-----------------------------------------------------------------------------------------------------------------------------|
 | id            | integer   | not null, primary key     | Trade log id                                                                                                                |
 | order_type    | string    | not null                  | Type of order: market order (default), limit order, stop loss order, stop limit order, trailing stop order, recurring order |
@@ -64,7 +65,7 @@
 * `ticker` references `stocks`
 
 ## `historical_data`
-| column name | data type | details               | description                                  |
+| Column Name | Data Type | Details               | Description                                  |
 |-------------|-----------|-----------------------|----------------------------------------------|
 | id          | integer   | not null, primary key |                                              |
 | ticker      | string    | not null              | Stock ticker                                 |
