@@ -235,6 +235,7 @@
 
     errors: {
         login: ["⚠️ Unable to log in with provided credentials."],
+        trade: ["Not enough funds"]
     },
 
     session: { currentUserId: 1 }
