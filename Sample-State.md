@@ -235,7 +235,8 @@
 
     errors: {
         login: ["⚠️ Unable to log in with provided credentials."],
-        trade: ["Not enough funds"]
+        trade: ["Not Enough Buying Power."],
+        search: ["We were unable to find any results for your search."]
     },
 
     session: { currentUserId: 1 }
