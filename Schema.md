@@ -41,6 +41,9 @@
 * index on `name, unique: true`
 * index on `ticker, unique: true`
 
+## `sectors`
+## `news`
+
 ## `trading_log`
 | Column Name   | Data Type | Details               | Description                                                                                                                 |
 |---------------|-----------|-----------------------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -79,6 +82,3 @@
 | `updated_at`  | datetime  | not null              | Automatic timestamp                          |
 
 * `ticker` references `stocks`
-
-## `sectors`
-## `news`
