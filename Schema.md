@@ -79,3 +79,6 @@
 | `updated_at`  | datetime  | not null              | Automatic timestamp                          |
 
 * `ticker` references `stocks`
+
+## `sectors`
+## `news`
