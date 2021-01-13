@@ -96,22 +96,22 @@
         sectors: {
             1: {
                 id: 1,
-                sectorsName: "technology",
+                sectorName: "technology",
             },
 
             2: {
                 id: 2,
-                sectorsName: "financial",
+                sectorName: "financial",
             },
 
             3: {
                 id: 3,
-                sectorsName: "communication services",
+                sectorName: "communication services",
             },
 
             4: {
                 id: 4,
-                sectorsName: "automotive",
+                sectorName: "automotive",
             },
         },
 
