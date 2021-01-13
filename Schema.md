@@ -53,6 +53,10 @@
 * `ticker` references `stocks`
 
 ## `sectors`
+| Column Name | Data Type | Details               | Description    |
+|-------------|-----------|-----------------------|----------------|
+| `id`          | integer   | not null, primary key |                |
+| `sector_name` | string    | not null              | Name of sector |
 
 
 ## `news`
