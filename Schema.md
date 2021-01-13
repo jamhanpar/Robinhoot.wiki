@@ -1,5 +1,4 @@
 ## `users`
-
 | Column Name      | Data Type | Details                   | Description                 |
 |------------------|-----------|---------------------------|-----------------------------|
 | `id`             | integer   | not null, primary key     | User's unique id            |
@@ -41,9 +40,21 @@
 * index on `name, unique: true`
 * index on `ticker, unique: true`
 
+
 ## `inventory`
+| Column Name | Data Type | Details               | Description                                    |
+|-------------|-----------|-----------------------|------------------------------------------------|
+| id          | integer   | not null, primary key |                                                |
+| user_id     | integer   | not null              | User that owns this specific stock ticker      |
+| ticker      | string    | not null              | Ticker symbol of the stock share that is owned |
+| qty_owned   | integer   | not null              | Quantity of stock shares owned by user         |
+
+
 ## `sectors`
+
+
 ## `news`
+
 
 ## `transaction_history`
 | Column Name   | Data Type | Details               | Description                                                                                                                 |
@@ -66,6 +77,7 @@
 
 * `user_id` references `users`
 * `ticker` references `stocks`
+
 
 ## `historical_data`
 | Column Name | Data Type | Details               | Description                                  |
