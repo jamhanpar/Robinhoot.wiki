@@ -135,7 +135,7 @@
             }
         },
         
-        tradingLog: {
+        transactionHistory: {
             1: {
                 id: 1,
                 orderType: "market order",
