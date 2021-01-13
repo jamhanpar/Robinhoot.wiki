@@ -41,10 +41,11 @@
 * index on `name, unique: true`
 * index on `ticker, unique: true`
 
+## `inventory`
 ## `sectors`
 ## `news`
 
-## `trading_log`
+## `transaction_history`
 | Column Name   | Data Type | Details               | Description                                                                                                                 |
 |---------------|-----------|-----------------------|-----------------------------------------------------------------------------------------------------------------------------|
 | `id`            | integer   | not null, primary key | Trade log id                                                                                                                |
