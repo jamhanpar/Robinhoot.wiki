@@ -23,22 +23,12 @@
 | `id`                   | integer   | not null, primary key     | Stock internal ID                                |
 | `name`                 | string    | not null, indexed, unique | Stock name                                       |
 | `ticker`               | string    | not null, indexed, unique | Stock ticker symbol                              |
-| `price `               | float     | not null                  | Stock price                                      |
-| `ceo`                  | string    | not null                  | Name of CEO                                      |
-| `employees`            | integer   | not null                  | # of employees working at the company            |
-| `headquarters`         | string    | not null                  | Location of corporate headquarter                |
-| `founded_yr`           | integer   | not null                  | Year the company was founded                     |
-| `mkt_cap`              | integer   | not null                  | Market cap of the company                        |
-| `pe_ratio`             | float     | not null                  | Price-earnings ratio                             |
-| `div_yld`              | float     | not null                  | Quarterly Dividend Yield                         |
-| `avg_vol`              | integer   | not null                  | Average volume traded for the week               |
-| `description`          | string    | not null                  | Description of the company and what they do      |
-| `sectors`              | string    | not null                  | A string of relevant sectors separated by commas |
 | `created_at`           | datetime  | not null                  | Automatic timestamp                              |
 | `updated_at`           | datetime  | not null                  | Automatic timestamp                              |
 
 * index on `name, unique: true`
 * index on `ticker, unique: true`
+-
 
 
 ## `inventory`
@@ -51,6 +41,8 @@
 
 * `user_id` references `users`
 * `ticker` references `stocks`
+* Note: will be utilizing IEX Cloud api for other stock related info such as "CEO, location, employee count, and etc."
+
 
 ## `sectors`
 | Column Name | Data Type | Details               | Description    |
