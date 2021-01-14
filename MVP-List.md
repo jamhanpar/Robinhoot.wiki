@@ -1,4 +1,4 @@
-1. Hosting on Heroku - 01/18/21
+### 1. Hosting on Heroku - 01/18/21
 
 2. New Account Creation- 01/19/21 - 1 day
 * Users can sign up
