@@ -28,7 +28,7 @@
 
 * index on `name, unique: true`
 * index on `ticker, unique: true`
--
+* Note: will be utilizing IEX Cloud api for other stock related info such as "CEO, location, employee count, and etc."
 
 
 ## `portfolio`
@@ -41,7 +41,6 @@
 
 * `user_id` references `users`
 * `ticker` references `stocks`
-* Note: will be utilizing IEX Cloud api for other stock related info such as "CEO, location, employee count, and etc."
 
 
 ## `news`
@@ -53,6 +52,7 @@
 | `title`       | string    | not null              | Title of news article        |
 | `summary`     | string    | not null              | Short summary of the article |
 | `url`         | string    | not null              | Url of the article           |
+
 
 ## `transaction_history`
 | Column Name   | Data Type | Details               | Description                                                                                                                 |
@@ -74,22 +74,4 @@
 | `updated_at`    | datetime  | not null              | Automatic timestamp                                                                                                         |
 
 * `user_id` references `users`
-* `ticker` references `stocks`
-
-
-## `historical_data`
-| Column Name | Data Type | Details               | Description                                  |
-|-------------|-----------|-----------------------|----------------------------------------------|
-| `id`          | integer   | not null, primary key |                                              |
-| `ticker`      | string    | not null              | Stock ticker                                 |
-| `date`        | datetime  | not null              | Date of stock price                          |
-| `time`        | datetime  | not null              | Time in hours                                |
-| `open`        | float     | not null              | Opening price in the given timeframe         |
-| `high`        | float     | not null              | Highest price in the given timeframe         |
-| `low`         | float     | not null              | Lowest price in the given timeframe          |
-| `close`       | float     | not null              | Closing price in the given timeframe         |
-| `volume`      | integer   | not null              | Average volume traded in the given timeframe |
-| `created_at`  | datetime  | not null              | Automatic timestamp                          |
-| `updated_at`  | datetime  | not null              | Automatic timestamp                          |
-
 * `ticker` references `stocks`
