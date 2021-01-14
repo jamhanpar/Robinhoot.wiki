@@ -8,7 +8,7 @@
 | `email`          | string    | not null, indexed, unique | User's email                |
 | `password_digest`| string    | not null                  | User's encrypted password   |
 | `session_token`  | string    | not null, indexed, unique | User's unique session token |
-| `balance`        | float     | not null                  | User's current balance      |
+| `balance`        | float     | not null                  | User's buying power         |
 | `created_at`     | datetime  | not null                  | Automatic timestamp         |
 | `updated_at`     | datetime  | not null                  | Automatic timestamp         |
 
