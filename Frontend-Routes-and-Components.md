@@ -7,9 +7,9 @@
             - MenuIndex
         - (main component goes here)
 
-
+## The following routes will render components under the NavBar
 * /
-    - Home
+    - Splash
 * /login
     - SessionForm
 * /signup
@@ -20,8 +20,9 @@
         - SectorsContainer
             - SectorIndex
                 - SectorIndexItem
-        - WatchlistIndex
-            - WatchlistIndexItem
+        - WatchlistContainer
+            - WatchlistIndex
+                - WatchlistIndexItem
         - NewsContainer
             - NewsIndex
                 - NewsIndexItem
@@ -35,7 +36,14 @@
         - SectorContainer
             - SectorIndex
                 - SectorIndexItem
+        - NewsContainer
+            - NewsIndex
+                - NewsIndexItem
     - TradeContainer
         - TradeForm
-* /
+* /sectors/:sectorId
+    - StockContainer
+        - StockIndex
+            - StockIndexItem
+        
     
