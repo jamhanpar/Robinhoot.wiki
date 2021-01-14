@@ -31,7 +31,7 @@
 -
 
 
-## `inventory`
+## `portfolio`
 | Column Name | Data Type | Details               | Description                                    |
 |-------------|-----------|-----------------------|------------------------------------------------|
 | `id`          | integer   | not null, primary key |                                                |
