@@ -44,13 +44,6 @@
 * Note: will be utilizing IEX Cloud api for other stock related info such as "CEO, location, employee count, and etc."
 
 
-## `sectors`
-| Column Name | Data Type | Details               | Description    |
-|-------------|-----------|-----------------------|----------------|
-| `id`          | integer   | not null, primary key |                |
-| `sector_name` | string    | not null              | Name of sector |
-
-
 ## `news`
 | Column Name | Data Type | Details               | Description                  |
 |-------------|-----------|-----------------------|------------------------------|
