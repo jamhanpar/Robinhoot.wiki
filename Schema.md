@@ -43,17 +43,6 @@
 * `ticker` references `stocks`
 
 
-## `news`
-| Column Name | Data Type | Details               | Description                  |
-|-------------|-----------|-----------------------|------------------------------|
-| `id`          | integer   | not null, primary key |                              |
-| `source`      | string    | not null              | News article source name     |
-| `timePosted`  | datetime  | not null              | Article published date       |
-| `title`       | string    | not null              | Title of news article        |
-| `summary`     | string    | not null              | Short summary of the article |
-| `url`         | string    | not null              | Url of the article           |
-
-
 ## `transaction_history`
 | Column Name   | Data Type | Details               | Description                                                                                                                 |
 |---------------|-----------|-----------------------|-----------------------------------------------------------------------------------------------------------------------------|
