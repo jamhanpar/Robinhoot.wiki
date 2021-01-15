@@ -25,9 +25,10 @@ API Endpoints
 - `GET /api/watchlist` - returns a list of stocks on a users watchlist
 - `POST /api/watchlist` - creates a new watchlist
 
+`watchedStocks`
+- `GET /api/watchedStocks` - list of stocks in a user's watchlist
+- `POST /api/watchedStocks` - adds a new stock to the watchlist
+
 `transaction_history`
 - `GET /api/transaction_history` - returns users previous trade transactions
 - `POST /api/transaction_history` - logs users buying or selling stocks
-
-`historical_data`
-- `GET /api/stocks/:stockId/historical_data` - returns historical stock data for stock charts``
