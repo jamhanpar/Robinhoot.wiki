@@ -79,6 +79,13 @@
                 id: 1,
                 watchlist: "Watchlist",
                 stockIds: [1, 2, 3, 4],
+                userId: 1,
+            },
+            2: {
+                id: 2,
+                watchlist: "Watchlist",
+                stockIds: [1, 2],
+                userId: 2,
             }
         },
     },
