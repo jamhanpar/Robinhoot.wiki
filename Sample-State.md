@@ -74,7 +74,7 @@
             },
         },
 
-        watchlist: {
+        watchlists: {
             1: {
                 id: 1,
                 watchlist: "Watchlist",
