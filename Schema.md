@@ -45,13 +45,23 @@
 ## `watchlist`
 | Column Name | Data Type | Details               | Description           |
 |-------------|-----------|-----------------------|-----------------------|
-| id          | integer   | not null, primary key |                       |
-| watchlist   | string    | not null              | Name of the watchlist |
-| ticker      | integer   | not null              | Stock ticker symbol   |
-| created_at  | datetime  | not null              | Automatic timestamp   |
-| updated_at  | datetime  | not null              | Automatic timestamp   |
+| `id`          | integer   | not null, primary key |                       |
+| `watchlist`   | string    | not null              | Name of the watchlist |
+| `user_id`     | integer   | not null              | Stock ticker symbol   |
+| `created_at`  | datetime  | not null              | Automatic timestamp   |
+| `updated_at`  | datetime  | not null              | Automatic timestamp   |
 
-* `ticker` references `stocks`
+* `user_id` references `users`
+
+
+## `stocks_in_watchlists`
+| Column Name | Data Type | Details               | Description           |
+|-------------|-----------|-----------------------|-----------------------|
+| `id`          | integer   | not null, primary key |                       |
+| `watchlist_id`   | integer    | not null              | Watchlist ID |
+| `stock_id`     | integer   | not null              | Stock ID   |
+| `created_at`  | datetime  | not null              | Automatic timestamp   |
+| `updated_at`  | datetime  | not null              | Automatic timestamp   |
 
 
 ## `transaction_history`
