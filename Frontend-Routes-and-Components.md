@@ -6,6 +6,7 @@
             - `SearchBar`
             - `MenuIndex`
         - (main component goes here)
+        - `Footer`
 
 ## The following routes will render components under the NavBar
 * `/`
