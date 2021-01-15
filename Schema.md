@@ -58,10 +58,13 @@
 | Column Name | Data Type | Details               | Description           |
 |-------------|-----------|-----------------------|-----------------------|
 | `id`          | integer   | not null, primary key |                       |
-| `watchlist_id`   | integer    | not null              | Watchlist ID |
-| `stock_id`     | integer   | not null              | Stock ID   |
+| `watchlist_id`| integer   | not null              | Watchlist ID          |
+| `stock_id`    | integer   | not null              | Stock ID              |
 | `created_at`  | datetime  | not null              | Automatic timestamp   |
 | `updated_at`  | datetime  | not null              | Automatic timestamp   |
+
+* `watchlist_id` references `watchlists`
+* `stock_id` references `stocks`
 
 
 ## `transaction_history`
