@@ -42,6 +42,18 @@
 * `ticker` references `stocks`
 
 
+## `watchlist`
+| Column Name | Data Type | Details               | Description           |
+|-------------|-----------|-----------------------|-----------------------|
+| id          | integer   | not null, primary key |                       |
+| watchlist   | string    | not null              | Name of the watchlist |
+| ticker      | integer   | not null              | Stock ticker symbol   |
+| created_at  | datetime  | not null              | Automatic timestamp   |
+| updated_at  | datetime  | not null              | Automatic timestamp   |
+
+* `ticker` references `stocks`
+
+
 ## `transaction_history`
 | Column Name   | Data Type | Details               | Description                                                                                                                 |
 |---------------|-----------|-----------------------|-----------------------------------------------------------------------------------------------------------------------------|
