@@ -7,9 +7,6 @@
                 firstName: "John",
                 lastName: "Smith",
                 username: "tradingforfun",
-                passwordDigest: "342lifavoj43r982jou1fjv",
-                sessionToken: "aflsk;jflqmf2109841812039mk",
-                balance: 25000.00,
             },
             
             2: {
@@ -17,9 +14,6 @@
                 firstName: "Bob",
                 lastName: "Smith",
                 username: "tradesforfun",
-                passwordDigest: "s3489jf28j1j1lkjf1l1",
-                sessionToken: "d425k34lkmf0923lkr02f02m2lkjf2klj",
-                balance: 100000.00
             }
         },
 
@@ -59,7 +53,7 @@
                 buyOrSell: "buy",
                 mkPrice: 1756.29,
                 actualShares: 10.00,
-                stockId: "GOOGL",
+                stockId: 3,
                 userId: 1,
             },
             2: {
@@ -67,7 +61,7 @@
                 buyOrSell: "buy",
                 mkPrice: 0.00,
                 actualShares: 2.00,
-                stockId: "AAPL",
+                stockId: 1,
                 userId: 2,
             },
             3: {
@@ -75,8 +69,16 @@
                 buyOrSell: "sell",
                 mkPrice: 129.16,
                 actualShares: 1.00,
-                stockId: "AAPL",
+                stockId: 1,
                 userId: 2,
+            },
+        },
+
+        watchlist: {
+            1: {
+                id: 1,
+                watchlist: "Watchlist",
+                stockIds: [1, 2, 3, 4],
             }
         },
     },
