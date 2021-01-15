@@ -17,18 +17,16 @@ API Endpoints
 - `GET /api/stocks` - returns list of stocks for search
 - `GET /api/stocks/:id` - returns a specific stock for stock detail page
 
-`sectors`
-- `GET /api/stocks/:stockId/sectors` - returns a list of sectors to redirect to relevant stock details page
+`portfolio`
+- `GET /api/user/:userId/portfolio` - returns a list of stocks owned by the user
+- `POST /api/portfolio` - adds new stocks owned by the user
 
-`news`
-- `GET /api/news` - returns news to be displayed in stock details
-
-`inventory`
-- `GET /api/inventory/users/:id` - return share count owned by user
-- `POST /api/inventory/users/:id` - update share quantity based on buy and sell
+`watchlist`
+- `GET /api/watchlist` - returns a list of stocks on a users watchlist
+- `POST /api/watchlist` - creates a new watchlist
 
 `transaction_history`
-- `GET /api/users/:userId/transaction_history` - returns users previous trade transactions
+- `GET /api/transaction_history` - returns users previous trade transactions
 - `POST /api/transaction_history` - logs users buying or selling stocks
 
 `historical_data`
