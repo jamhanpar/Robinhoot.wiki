@@ -35,11 +35,11 @@
 |-------------|-----------|-----------------------|------------------------------------------------|
 | `id`          | integer   | not null, primary key |                                                |
 | `user_id`     | integer   | not null              | User that owns this specific stock ticker      |
-| `ticker`      | string    | not null              | Ticker symbol of the stock share that is owned |
+| `stock_id`    | integer   | not null, foreign key | Ticker symbol of the stock share that is owned |
 | `qty_owned`   | integer   | not null              | Quantity of stock shares owned by user         |
 
 * `user_id` references `users`
-* `ticker` references `stocks`
+* `stock_id` references `stocks`
 
 
 ## `watchlist`
@@ -74,10 +74,10 @@
 | `buy_or_sell`   | string    | not null              | Indicator of buying stock or selling stock, options are: 'buy' or 'sell'                                                    |
 | `mkt_price`     | float     | not null              | Current stock price                                                                                                         |
 | `actual_shares` | float     | not null              | # of shares actually purchased or sold                                                                                      |
-| `ticker`        | string    | not null, foreign key | stock symbol purchased                                                                                                      |
+| `stock_id`      | integer   | not null, foreign key | ID of stock purchased                                                                                                      |
 | `user_id`       | integer   | not null, foreign key | ID of logged in user                                                                                                        |
 | `created_at`    | datetime  | not null              | Automatic timestamp                                                                                                         |
 | `updated_at`    | datetime  | not null              | Automatic timestamp                                                                                                         |
 
 * `user_id` references `users`
-* `ticker` references `stocks`
+* `stock_id` references `stocks`
