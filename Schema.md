@@ -54,7 +54,7 @@
 * `user_id` references `users`
 
 
-## `stocks_in_watchlists`
+## `watched_stocks`
 | Column Name | Data Type | Details               | Description           |
 |-------------|-----------|-----------------------|-----------------------|
 | `id`          | integer   | not null, primary key |                       |
