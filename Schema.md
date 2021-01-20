@@ -2,8 +2,6 @@
 | Column Name      | Data Type | Details                   | Description                 |
 |------------------|-----------|---------------------------|-----------------------------|
 | `id`             | integer   | not null, primary key     | User's unique id            |
-| `first_name`     | string    | not null                  | User's first name           |
-| `last_name`      | string    | not null                  | User's last name            |
 | `username`       | string    | not null, indexed, unique | User's username             |
 | `email`          | string    | not null, indexed, unique | User's email                |
 | `password_digest`| string    | not null                  | User's encrypted password   |
