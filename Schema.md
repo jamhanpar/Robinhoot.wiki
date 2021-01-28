@@ -4,7 +4,7 @@
 | `id`             | integer   | not null, primary key     | User's unique id            |
 | `first_name`     | string    | not null                  | User's first name           |
 | `last_name`      | string    | not null                  | User's last name            |
-| `username`       | string    | not null, indexed, unique | User's username             |
+| `funds`          | float     | not null, default 0.0     | User's trading funds        |
 | `email`          | string    | not null, indexed, unique | User's email                |
 | `password_digest`| string    | not null                  | User's encrypted password   |
 | `session_token`  | string    | not null, indexed, unique | User's unique session token |
