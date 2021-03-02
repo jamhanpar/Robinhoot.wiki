@@ -47,7 +47,7 @@
 |-------------|-----------|-----------------------|-----------------------|
 | `id`          | integer   | not null, primary key |                       |
 | `watchlist`   | string    | not null              | Name of the watchlist |
-| `user_id`     | integer   | not null              | Stock ticker symbol   |
+| `user_id`     | integer   | not null              | User ID               |
 | `created_at`  | datetime  | not null              | Automatic timestamp   |
 | `updated_at`  | datetime  | not null              | Automatic timestamp   |
 
@@ -59,7 +59,7 @@
 |-------------|-----------|-----------------------|-----------------------|
 | `id`          | integer   | not null, primary key |                       |
 | `watchlist_id`| integer   | not null              | Watchlist ID          |
-| `stock_id`    | integer   | not null              | Stock ID              |
+| `stock_id`    | integer   | not null              | Stock Symbol          |
 | `created_at`  | datetime  | not null              | Automatic timestamp   |
 | `updated_at`  | datetime  | not null              | Automatic timestamp   |
 
